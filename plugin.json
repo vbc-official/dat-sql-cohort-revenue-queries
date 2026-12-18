@@ -1,0 +1,17 @@
+{
+  "name": "dat-sql-cohort-revenue-queries",
+  "displayName": "Writing Reusable SQL Queries for Net Revenue Retention and Cohorts (Viết truy vấn SQL tái sử dụng cho Net Revenue Retention và Cohort)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-sql-cohort-revenue-queries",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Reusable SQL Queries for Net Revenue Retention and Cohorts | Viết truy vấn SQL tái sử dụng cho Net Revenue Retention và Cohort - Xây dựng truy vấn SQL chuẩn theo từng hệ quản",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-sql-cohort-revenue-queries (Viết truy vấn SQL tái sử dụng cho Net Revenue Retention và Cohort) to my current task",
+    "Validate inputs and checklist for dat-sql-cohort-revenue-queries"
+  ]
+}
